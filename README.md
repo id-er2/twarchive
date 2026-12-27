@@ -7,6 +7,9 @@ Archive's CDX API and X's public oEmbed endpoint, nothing else.
 
 ## Usage
 
+> **Windows:** type `python` where these examples say `python3`. The Python
+> installer puts `python` and `py` on PATH, not `python3`.
+
 ```
 git clone https://github.com/id-er2/twarchive.git
 cd twarchive
